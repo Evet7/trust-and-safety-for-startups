@@ -1,0 +1,12 @@
+{
+  "name": "trust-and-safety-handbook",
+  "owner": { "name": "Evet7" },
+  "description": "Private marketplace for the Trust and Safety Handbook plugin.",
+  "plugins": [
+    {
+      "name": "trust-and-safety-handbook",
+      "source": "./",
+      "description": "Trust and safety chapters as skills, each with a method and a Verify list."
+    }
+  ]
+}

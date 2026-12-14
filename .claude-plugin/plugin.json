@@ -1,0 +1,8 @@
+{
+  "name": "trust-and-safety-handbook",
+  "displayName": "Trust and Safety Handbook",
+  "description": "Trust and safety chapters as skills: age assurance, vendor risk, UGC gates, model evaluation, policy calibration, safety SLAs and more.",
+  "author": { "name": "Evet7" },
+  "repository": "https://github.com/Evet7/trust-and-safety-for-startups",
+  "skills": ["./chapters/"]
+}
