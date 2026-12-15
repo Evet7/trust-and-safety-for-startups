@@ -244,6 +244,8 @@ flowchart TB
 - Google, *Site Reliability Engineering*, chapter "Addressing Cascading Failures" (graceful degradation): https://sre.google/sre-book/addressing-cascading-failures/
 - Microsoft, *PhotoDNA* (hash matching): https://www.microsoft.com/en-us/photodna
 
+**Further reading:** Everything in Moderation, *How to evaluate Trust & Safety vendors* (a free guide to running a vendor RFP, complementary to this chapter's risk template): https://www.everythinginmoderation.co/p/trust-safety-vendor-rfp-guide
+
 ---
 
 ## Verify

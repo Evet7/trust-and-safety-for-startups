@@ -29,6 +29,10 @@ kids, without a big safety team. Every chapter works two ways:
 | [Moderation callbacks](chapters/moderation-callbacks/SKILL.md) | A vendor sends moderation results to your webhook and you must prove they are real |
 | [Hold or expose](chapters/hold-or-expose/SKILL.md) | You must decide what new uploads do while moderation is still running |
 | [System risk tiers](chapters/system-risk-tiers/SKILL.md) | You need to know how much safety rigor a system needs, especially recommendations and feeds |
+| [Metrics instrumentation](chapters/metrics-instrumentation/SKILL.md) | You need safety metrics (coverage, time to action, appeal overturns) and the logs don't support them yet |
+| [Policy as code](chapters/policy-as-code/SKILL.md) | A policy has to become rules, queues and review gates you can version, test and roll back |
+| [Transparency report pipeline](chapters/transparency-report-pipeline/SKILL.md) | You must publish transparency reports or send statements of reasons, and want them built from data, not by hand |
+| [Safety incident runbook](chapters/safety-incident-runbook/SKILL.md) | Harmful content is spreading, moderation went quiet, or a safety system is making many wrong calls at once |
 
 More chapters will follow the same shape.
 
